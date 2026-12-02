@@ -2,7 +2,7 @@
 
 Data Science student at the **IT University of Copenhagen** (BSc, 2026–2029). I build data pipelines and analyses in Python and SQL, and I spent ten months running marketing for a law firm, so I care about what the numbers mean for real decisions.
 
----
+
 
 ## Projects
 
