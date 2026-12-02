@@ -2,8 +2,6 @@
 
 Data Science student at the **IT University of Copenhagen** (BSc, 2026–2029). I build data pipelines and analyses in Python and SQL, and I spent ten months running marketing for a law firm, so I care about what the numbers mean for real decisions.
 
-**Looking for:** a student job (about 15 hours a week) in data, analytics or marketing analytics in Copenhagen. Available now.
-
 ---
 
 ## Projects
@@ -32,8 +30,6 @@ Data Science student at the **IT University of Copenhagen** (BSc, 2026–2029). 
 - 53 Facebook posts reached about 75,000 views, and median engagement per post nearly doubled from Feb–May to Jun–Nov.
 - Analysed Meta Ads results, maintained the WordPress site and ran an SEO and AI-search audit against local competitors.
 
-<!-- Add 2–3 screenshots of posts or Reels here once the firm has approved it. -->
-
 ---
 
 ## Toolbox
@@ -41,8 +37,6 @@ Data Science student at the **IT University of Copenhagen** (BSc, 2026–2029). 
 **Data:** Python (pandas, matplotlib, seaborn, scikit-learn, Jupyter) · SQL / MySQL · Power BI · Excel
 **Engineering:** Git · GitHub Actions · AWS RDS · APIs · web scraping
 **Marketing:** Meta Business Suite · Meta Ads reporting · SEO · WordPress · Canva · CapCut
-
-**Currently learning at ITU:** Introduction to Data Science and Programming · Linear Algebra and Optimization · Foundations of Probability
 
 **Languages:** Polish (native) · Danish (fluent) · English (fluent)
 
