@@ -6,21 +6,20 @@ Data Science student at the **IT University of Copenhagen** (BSc, 2026–2029). 
 
 ## Projects
 
+### [Danish Data Job Radar](https://github.com/Alan-Nadolski/Data-Job-Market-Analysis)
+`Python` `DuckDB` `dbt` `Parquet` `pandas`
+
+- Collects data job ads from Jobnet every day and tracks each ad over time, so repeat ads are counted once.
+- Stores the raw results in Parquet and DuckDB and cleans them with dbt models.
+- Fills in missing locations from postal codes, so Copenhagen is split into districts instead of looking empty.
+- In progress: skills extraction and a dashboard are next.
+
 ### [Automated YouTube data pipeline](https://github.com/Alan-Nadolski/Youtube_Analysis)
 `Python` `YouTube Data API` `MySQL` `AWS RDS` `GitHub Actions` `EasyOCR`
 
 - Runs every week on GitHub Actions and collects the most-viewed new videos for seven data-science search terms.
 - Stores videos, channel stats and top comments in a MySQL database on AWS RDS.
 - Downloads the thumbnails and reads their text with OCR (about 4,700 so far), to study what makes videos perform.
-
-### [Danish data job market analysis](https://github.com/Alan-Nadolski/Data-Jobs-In-Denmark)
-`Python` `pandas` `seaborn` `Octoparse` `Power BI`
-
-- Scraped and cleaned 1,483 LinkedIn data job listings from 615 companies across Denmark.
-- Extracted the skills asked for from Danish and English job descriptions and built an interactive Power BI dashboard.
-- Findings: Excel appears in 2.5× more listings than Python, and more than half of the jobs are in Copenhagen.
-
----
 
 ## Marketing work
 
